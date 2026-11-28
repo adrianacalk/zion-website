@@ -2,6 +2,9 @@
 
 Newest changes at the top. One line per change is plenty.
 
+## v3.15 — 2026-11-28
+- Plan a Visit: new "Visiting Castroville?" section (id visitors) after Parking, with jump-list link: sanctuary open for drop-ins during office hours or by appointment, Fiorella Fridays by arrangement. Section backgrounds re-alternated after it.
+
 ## v3.14 — 2026-11-28
 - Docs only: README "Still to do" refreshed (done items, slideshow how-to), CLAUDE.md and Cursor rules open items and Church Center category ids.
 
