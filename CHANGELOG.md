@@ -2,6 +2,9 @@
 
 Newest changes at the top. One line per change is plenty.
 
+## v3.17 — 2026-11-28
+- Advent & Christmas 2026 flyer PDF added (docs/zion-lutheran-advent-christmas-2026-flyer.pdf), linked from the Home Advent box and the Plan a Visit Advent section.
+
 ## v3.16 — 2026-11-28
 - Plan a Visit: "Visiting Castroville?" moved after Lent & Easter (jump list too); backgrounds re-alternated.
 
