@@ -2,6 +2,9 @@
 
 Newest changes at the top. One line per change is plenty.
 
+## v3.12 — 2026-11-28
+- Give: added Youth and Building fund boxes.
+
 ## v3.11 — 2026-11-28
 - Home hero is now a 3-photo slideshow (new steeple photo, church meal, picnic), fading every 6 seconds; off for reduce-motion. hero-steeple.jpg replaced with the new photo (also the sharing image). New images hero-meal.jpg, hero-picnic.jpg. CSS .hero__photo fades, js/main.js part 4.
 
