@@ -324,7 +324,12 @@ img { display: block; max-width: 100%; height: auto; }
 .hero__photo {                     /* the photo fills the whole hero */
   position: absolute; inset: 0;
   width: 100%; height: 100%; object-fit: cover;
+  transition: opacity 1.5s ease-in-out;
 }
+/* Slideshow: photos after the first start hidden; main.js fades each one in with .is-showing */
+.hero__photo ~ .hero__photo { opacity: 0; }
+.hero__photo.is-showing { opacity: 1; }
+.hero__photo--steeple { object-position: 65% center; }   /* keeps the steeple in view on phones */
 .hero::before {                    /* dark tint over the photo so white text is readable */
   content: ""; position: absolute; inset: 0; z-index: 1;
   background: linear-gradient(rgba(20, 14, 12, .5), rgba(20, 14, 12, .68));

@@ -135,9 +135,14 @@
          send each kind of visitor one click deeper, and give Google plain text to read. -->
     <main id="main">
 
-      <!-- ===== HERO: big steeple photo with the church name ===== -->
+      <!-- ===== HERO: slideshow of photos behind the church name =====
+           The first photo shows right away; the others fade in one after another (js/main.js).
+           To swap a photo: replace the file with the same name, or change src, alt, width and height.
+           To add or remove a slide: add or delete an <img class="hero__photo"> line (keep the first one). -->
       <section class="hero" aria-label="Welcome">
-        <img class="hero__photo" src="images/hero-steeple.jpg" alt="The steeple of Zion Lutheran Church in Castroville, Texas" width="1280" height="783" fetchpriority="high">
+        <img class="hero__photo hero__photo--steeple" src="images/hero-steeple.jpg" alt="Zion Lutheran Church and its steeple in Castroville, Texas" width="1600" height="900" fetchpriority="high">
+        <img class="hero__photo" src="images/hero-meal.jpg" alt="Members sharing a meal together in the Fellowship Hall" width="1600" height="899" loading="lazy">
+        <img class="hero__photo" src="images/hero-picnic.jpg" alt="Children and adults gathered around a picnic table outdoors" width="1600" height="1066" loading="lazy">
         <div class="hero__content">
           <h1>Zion Lutheran</h1>
           <p class="hero__subtitle">Worshiping together in historic Castroville since 1852</p>
