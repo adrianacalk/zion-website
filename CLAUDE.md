@@ -45,8 +45,11 @@ Long pages (Plan a Visit, Ministries) have a jump list at the top; each link's `
 
 ## Known open items (search for TODO; full list in README.md "Still to do")
 VBS registration link and 2027 dates/times (vbs.html); Lent/Easter 2027 dates (plan-a-visit.html);
-youth group, Ladies' Bible Study, Altar Guild, Alpha dates, food pantry needs, Love INC volunteering (ministries.html);
-worship leader during the pastor search, council members, office staff (team.html); optional sermon embed (sermons.html);
+confirm Youth and Building fund names match Church Center (give.html);
+optional: Alpha dates, food pantry needs, Love INC volunteering (ministries.html); newest sermon embed (sermons.html);
 verify Ham Dinner date vs. 2026 flyer and 2026 band name (Joyful Noise) (ham-dinner.html).
+Home hero is a slideshow: `.hero__photo` images in index.html, fade logic in js/main.js part 4 (first image keeps fetchpriority="high").
+Church Center calendar category ids: Choir 439770, Rummage Sale 439769, Advent and Christmas 439768, Lent and Easter 439767, Youth 439766, Fiorella Friday 439765
+(filtered link: https://zion-castroville.churchcenter.com/calendar?view=list&category=ID).
 Hosting: Netlify from GitHub (push to main publishes). Google Analytics ID: `G-QFN812B2KW` (2 places per page).
 Giving link: https://zion-castroville.churchcenter.com/giving

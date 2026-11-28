@@ -2,6 +2,9 @@
 
 Newest changes at the top. One line per change is plenty.
 
+## v3.14 — 2026-11-28
+- Docs only: README "Still to do" refreshed (done items, slideshow how-to), CLAUDE.md and Cursor rules open items and Church Center category ids.
+
 ## v3.13 — 2026-11-28
 - Ministries > Choirs: links to the Church Center calendar filtered to the Choir category (439770).
 

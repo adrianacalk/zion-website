@@ -20,7 +20,7 @@ VS Code or Cursor), change, save, and look at in your web browser.
 
 | File | What it is |
 |---|---|
-| `index.html` | Home page (steeple photo, Sundays at Zion, "Find your way in" boxes, "Happening at Zion" boxes, Lutheran roots section, pastor search notice) |
+| `index.html` | Home page (photo slideshow, Sundays at Zion, "Find your way in" boxes, "Happening at Zion" boxes, Lutheran roots section, pastor search notice) |
 | `plan-a-visit.html` | Plan a Visit: Sunday schedule, map, parking, worship style, children, livestream, sermons, Advent & Christmas, Lent & Easter, office contact. Jump list at the top. |
 | `ministries.html` | Ministries: youth, adult Sunday School, Ladies' Bible Study, fellowship, Altar Guild, choirs, facilities, baptisms/weddings/funerals, cemetery, library, Alpha, food pantry, Love INC, missions grant. Jump list at the top. |
 | `team.html` | About > Team (pastor search, ministry team, office) |
@@ -35,7 +35,7 @@ VS Code or Cursor), change, save, and look at in your web browser.
 | `call.html` | Call to Pastoral Ministry (temporary, during the pastor search). Not in the menu; the pastor search notices on Home and Team link to it. |
 | `404.html` | "Page not found" page the web host shows for a wrong address |
 | `css/style.css` | The one stylesheet: all colors, fonts, spacing and layout. Colors are at the very top. |
-| `js/main.js` | A few lines of JavaScript: opens the phone menu and the drop-downs, and sets the footer year. |
+| `js/main.js` | A few lines of JavaScript: opens the phone menu and the drop-downs, sets the footer year, and runs the Home photo slideshow. |
 | `images/` | Every photo and the logo. |
 | `docs/` | Files people can download (the missions grant application PDF). |
 | `sitemap.xml` | List of pages for Google. Add a line if you add a page. |
@@ -223,8 +223,8 @@ These are marked in the pages with `<!-- TODO: ... -->` comments. Search for `TO
 Last updated 2026-11-28.
 
 **Launch**
-- [ ] **Netlify**: create the account under the church admin account, import the GitHub repository
-      (Option B above), check the site at its `netlify.app` address.
+- [x] **Netlify account**: created under the church admin account (web@zion-castroville.org).
+- [ ] **Connect Netlify to GitHub**: import the repository (Option B above), check the site at its `netlify.app` address.
 - [ ] **Domain**: point zion-castroville.org at Netlify from Network Solutions (website records only, not MX).
 - [ ] **Google Search Console**: add the site, verify it, submit `https://zion-castroville.org/sitemap.xml`.
 - [ ] **Old addresses** (optional): add more lines to `_redirects` for old-site pages people may have
@@ -237,14 +237,19 @@ Last updated 2026-11-28.
       and fill in the October 2027 date when it is set.
 - [ ] **Band name** (`ham-dinner.html`): "2026: the Joyful Noise band".
 - [ ] **Lent and Easter 2027 dates** (`plan-a-visit.html`).
-- [ ] **Ministries details** (`ministries.html`): youth group (if any); Ladies' Bible Study; Altar Guild;
-      next Alpha (optional); food pantry needs (optional); how members can volunteer with Love INC (optional).
-- [ ] **Team** (`team.html`): who leads worship during the pastor search; other council members and office staff;
-      check that every name listed is still current.
-- [ ] **Sermons** (`sermons.html`, optional): paste a YouTube embed of the newest sermon.
+- [ ] **Give funds** (`give.html`): check that "Youth" and "Building" match the names in Church Center's Fund list.
+- [ ] **Optional extras** (`ministries.html`): next Alpha dates; food pantry needs; how members can volunteer with Love INC.
+- [ ] **Sermons** (optional, `sermons.html`): paste a YouTube embed of the newest sermon.
 
 **Done recently:** Church Center calendar embed, Google Analytics, social links for Google (schema sameAs),
-rummage sale location, parking, worship style and Communion note, nursery/quiet room, Call page.
+rummage sale location, parking, worship style and Communion note, nursery/quiet room, playground, Call page,
+Sunday School 8:45 am everywhere, youth, Ladies' Bible Study and Altar Guild details, team and visiting pastors,
+sermon playlists by pastor, choir calendar link, new Fellowship/Youth/bell choir photos, Home slideshow,
+Youth and Building funds.
+
+**Home slideshow:** the hero photos are the `<img class="hero__photo">` lines at the top of `index.html`
+(`hero-steeple.jpg`, `hero-meal.jpg`, `hero-picnic.jpg`). Swap a photo like any other; add or delete a line to
+change the number of slides (keep the steeple first). Seconds per slide: `var seconds = 6;` in `js/main.js`.
 
 Seasonal reminders (not TODOs): the Advent & Christmas 2026 box appears on `index.html`,
 `calendar.html` and `plan-a-visit.html`; update or remove it after Christmas. The 175th anniversary box on
