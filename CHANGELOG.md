@@ -2,6 +2,9 @@
 
 Newest changes at the top. One line per change is plenty.
 
+## v3.18 — 2026-11-28
+- Advent box (Home) and Plan a Visit Advent highlight: added the Dec 4 Bell Choir open practice at Fiorella Friday and the Dec 5 Candlelight Home Tour. Flyer PDF updated with the Dec 4 open practice on both pages.
+
 ## v3.17 — 2026-11-28
 - Advent & Christmas 2026 flyer PDF added (docs/zion-lutheran-advent-christmas-2026-flyer.pdf), linked from the Home Advent box and the Plan a Visit Advent section.
 
