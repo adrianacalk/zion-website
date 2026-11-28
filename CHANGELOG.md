@@ -2,6 +2,9 @@
 
 Newest changes at the top. One line per change is plenty.
 
+## v3.13 — 2026-11-28
+- Ministries > Choirs: links to the Church Center calendar filtered to the Choir category (439770).
+
 ## v3.12 — 2026-11-28
 - Give: added Youth and Building fund boxes.
 
